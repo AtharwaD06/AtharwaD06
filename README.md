@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Atharwa Dabke</h1>
-<h3 align="center">I am a Mechanical Engineer proficient with CAD software such as CATIA V5, AutoCAD. I am proficient with programming languages like C, C++, Python but Python is my main strength. I work with tools such as Python, MATLAB/Simulink, CATIA, ANSYS, TensorFlow, PyTorch, and OpenCV to solve real-world engineering problems across mechanical, automotive, AI and ML domains.</h3>
+<h3 align="center">I am a Mechanical Engineer proficient with CAD software such as CATIA V5, AutoCAD. I am proficient with programming languages like C++, Python but Python is my main strength. I work with tools such as Python, MATLAB/Simulink, CATIA, ANSYS, TensorFlow, PyTorch, and OpenCV to solve real-world engineering problems across mechanical, automotive, AI and ML domains.</h3>
 
 - 📫 How to reach me **atharwa.dabke@gmail.com**
 
